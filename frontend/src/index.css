@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #5B3DF5;
+  --brand-soft: #EEEBFF;
+  --accent: #FF8A00;
+  --ink: #14121F;
+  --muted: #5D5A70;
+  --surface: #FFFFFF;
+  --canvas: #FAF8F5;
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  --whatsapp: #25D366;
+}
+
+.dark {
+  --brand: #8B7BFF;
+  --brand-soft: #1E1A3D;
+  --accent: #FFA53D;
+  --ink: #F4F3FA;
+  --muted: #A9A6BC;
+  --surface: #16141F;
+  --canvas: #0C0B12;
+  --success: #4ADE80;
+  --warning: #FBBF24;
+  --danger: #F87171;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--canvas);
+  color: var(--ink);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Telugu typography optimization */
+[lang="te"] {
+  line-height: 1.7;
+}
+
+[lang="te"] h1,
+[lang="te"] h2,
+[lang="te"] h3 {
+  font-family: 'Noto Sans Telugu', sans-serif;
+  line-height: 1.4;
+  font-size: 92%;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(91, 61, 245, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(91, 61, 245, 0.4);
+}
+
+/* Glass header effect */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.dark .glass-nav {
+  background: rgba(22, 20, 31, 0.88);
+}
+
+/* Mesh gradient hero background */
+.bg-mesh-hero {
+  background: radial-gradient(at 0% 0%, rgba(91, 61, 245, 0.14) 0px, transparent 50%),
+              radial-gradient(at 100% 100%, rgba(255, 138, 0, 0.12) 0px, transparent 50%),
+              radial-gradient(at 50% 50%, rgba(238, 235, 255, 0.5) 0px, transparent 70%);
+}
